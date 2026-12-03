@@ -5,7 +5,7 @@
       "notFoundText": "Page Not Found"
     },
     "Footer": {
-      "logoImage": "/main logo/footer-logo.png",
+      "logoImage": "/main logo/footer-logo.webp",
       "logoAlt": "Global Diplomacy Hub — Embassies & Consulates",
       "copyrightText": "Global Diplomacy Hub. All Rights Reserved. Powered by Lestow",
       "description": "Official information and consular services from our embassies and consulates worldwide.",
@@ -132,7 +132,7 @@
         "Header": {
           "variants": {
             "WedBlissHeader2": {
-              "logo": "/main logo/logo.png",
+              "logo": "/main logo/logo.webp",
               "logoAlt": "Global Diplomacy Hub — Embassies & Consulates",
               "navLinks": [
                 {
@@ -191,7 +191,7 @@
               "title2": "Student Visa Journey",
               "image1": "/other/1.webp",
               "imageAlt": "Embassy building with international flags",
-              "heroImage": "/other/hero-2.png",
+              "heroImage": "/other/hero-2.webp",
               "airplaneImage": "/other/hero-airplane.webp",
               "passportImage": "/about/passport.webp",
               "heroImageAlt": "Students studying together in front of the New York skyline and Statue of Liberty",
