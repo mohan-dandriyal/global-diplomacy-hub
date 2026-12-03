@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-playfair-display);
+
+  --color-primary: #0c2038;
+  --color-secondary: #b58a29;
+}
+
+@utility section-spacing {
+  @apply py-9 sm:py-11 lg:py-14;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair-display), serif;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-hover-card] {
+    transition: translate 220ms ease, box-shadow 220ms ease;
+  }
+
+  [data-hover-card]:is(:hover, :focus-within) {
+    translate: 0 -2px;
+    box-shadow: 0 10px 24px rgb(12 32 56 / 14%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
