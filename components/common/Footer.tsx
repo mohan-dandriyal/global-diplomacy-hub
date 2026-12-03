@@ -78,7 +78,7 @@ export default function Footer() {
                         sizes="100vw"
                         className="object-cover object-[58%_center] lg:object-center"
                     />
-                    <div className="absolute inset-0 bg-linear-to-br from-[#0c2038]/90 via-[#102840]/80 to-[#081a2d]/75" />
+                    <div className="absolute inset-0 bg-linear-to-br from-[#0a1c31]/92 via-[#102840]/92 to-[#0a1c31]/92" />
                 </div>
             )}
 
