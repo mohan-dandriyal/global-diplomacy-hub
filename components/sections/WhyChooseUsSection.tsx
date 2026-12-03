@@ -24,6 +24,8 @@ const iconMap: Record<string, LucideIcon> = {
 
 export default function WhyChooseUsSection() {
   const section = useRef<HTMLElement>(null);
+  const planeFrame = useRef<HTMLDivElement>(null);
+  const plane = useRef<HTMLDivElement>(null);
 
   useGSAP(() => {
     const media = gsap.matchMedia();
@@ -34,8 +36,21 @@ export default function WhyChooseUsSection() {
         scrollTrigger: { trigger: section.current, start: "top 85%", once: true },
       })
         .from("[data-why-intro]", { opacity: 0, y: 20, duration: 0.6 })
-        .from("[data-why-plane]", { opacity: 0, x: -36, y: 18, duration: 0.95 }, 0.15)
         .from("[data-why-feature]", { opacity: 0, y: 18, stagger: 0.13, duration: 0.6 }, 0.2);
+
+      gsap.from(plane.current, {
+        opacity: 0.45,
+        xPercent: -24,
+        yPercent: 22,
+        rotation: -9,
+        ease: "none",
+        scrollTrigger: {
+          trigger: planeFrame.current,
+          start: "top bottom",
+          end: "center 55%",
+          scrub: 0.45,
+        },
+      });
     }, section);
 
     return () => media.revert();
@@ -60,14 +75,16 @@ export default function WhyChooseUsSection() {
               descriptionClassName="mt-4 max-w-md leading-relaxed text-slate-700"
             />
           </div>
-          <div data-why-plane className="relative mx-auto mt-4 h-36 max-w-lg sm:h-44 lg:h-52">
-            <Image
-              src={WhatWeDoData.image}
-              alt={WhatWeDoData.imageAlt}
-              fill
-              sizes="(min-width: 1024px) 510px, (min-width: 768px) 45vw, 90vw"
-              className="object-contain drop-shadow-[0_15px_9px_rgba(20,55,100,0.22)]"
-            />
+          <div ref={planeFrame} className="relative mx-auto md:mt-20 mt-4 h-36 max-w-lg sm:h-44 lg:h-52">
+            <div ref={plane} className="absolute inset-0">
+              <Image
+                src={WhatWeDoData.image}
+                alt={WhatWeDoData.imageAlt}
+                fill
+                sizes="(min-width: 1024px) 510px, (min-width: 768px) 45vw, 90vw"
+                className="object-contain drop-shadow-[0_15px_9px_rgba(20,55,100,0.22)]"
+              />
+            </div>
           </div>
         </div>
 

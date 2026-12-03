@@ -83,7 +83,7 @@ export default function ServicesSection() {
                                         aria-expanded={expanded}
                                         aria-controls={detailsId}
                                         onClick={() => setOpenServiceId(expanded ? null : service.id)}
-                                        className={`absolute z-20 focus-visible:outline-2 focus-visible:outline-[#e5bd66] ${expanded ? "right-4 top-4 min-h-11 rounded-full px-3 text-xs font-semibold text-white hover:bg-white/10" : "inset-0 rounded-2xl -outline-offset-4 group-hover:pointer-events-none"}`}
+                                        className={`absolute z-20 hidden focus-visible:outline-2 focus-visible:outline-[#e5bd66] sm:block ${expanded ? "right-4 top-4 min-h-11 rounded-full px-3 text-xs font-semibold text-white hover:bg-white/10" : "inset-0 rounded-2xl -outline-offset-4 group-hover:pointer-events-none"}`}
                                     >
                                         {expanded && "Show photo"}
                                     </button>
@@ -100,14 +100,14 @@ export default function ServicesSection() {
                                         <a
                                             href="#contact"
                                             aria-label={`Ask about ${service.title}`}
-                                            className={`mt-auto inline-flex min-h-10 w-fit items-center rounded-lg px-4 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${expanded ? "" : "pointer-events-none group-hover:pointer-events-auto focus-visible:pointer-events-auto"} bg-white text-primary hover:bg-slate-200`}
+                                            className={`mt-auto inline-flex min-h-10 w-fit items-center rounded-lg px-4 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${expanded ? "" : "sm:pointer-events-none sm:group-hover:pointer-events-auto sm:focus-visible:pointer-events-auto"} bg-white text-primary hover:bg-slate-200`}
                                         >
                                             Explore
                                         </a>
                                     </div>
                                     <div
                                         aria-hidden="true"
-                                        className={`pointer-events-none absolute inset-0 z-10 overflow-hidden transition-opacity duration-300 motion-reduce:transition-none ${expanded ? "opacity-0" : "opacity-100 group-hover:opacity-0 group-has-[a:focus-visible]:opacity-0"}`}
+                                        className={`pointer-events-none absolute inset-0 z-10 hidden overflow-hidden transition-opacity duration-300 motion-reduce:transition-none sm:block ${expanded ? "opacity-0" : "opacity-100 group-hover:opacity-0 group-has-[a:focus-visible]:opacity-0"}`}
                                     >
                                         <Image
                                             src={service.image}
