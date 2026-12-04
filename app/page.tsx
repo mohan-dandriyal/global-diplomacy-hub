@@ -10,15 +10,13 @@ import ServicesSection from "@/components/sections/ServicesSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSections";
 import WhyChooseUsSection from "@/components/sections/WhyChooseUsSection";
 
-export default function Home() {
+ function HomeSections() {
   return (
     <>
-      <div className="bg-[#f4f5fe]">
         <Header />
-        <HeroSection />
-      </div>
 
       <main id="home" className="min-h-screen scroll-mt-24 bg-white">
+        <HeroSection />
         <AboutSection />
         <ServicesSection />
         <EmbassiesSection />
@@ -30,5 +28,14 @@ export default function Home() {
       <Footer />
       <SectionScrollAnimations />
     </>
+  );
+}
+
+
+export default function HomePage() {
+  return (
+    <div className="bg-[#f4f5fe]">
+      <HomeSections />
+    </div>
   );
 }

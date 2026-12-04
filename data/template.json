@@ -7,7 +7,11 @@
     "Footer": {
       "logoImage": "/main logo/footer-logo.webp",
       "logoAlt": "Global Diplomacy Hub — Embassies & Consulates",
-      "copyrightText": "Global Diplomacy Hub. All Rights Reserved. Powered by Lestow",
+      "copyRight": {
+        "copyrightText": "2026 Global Diplomacy Hub. All Rights Reserved. Powered by",
+        "PoweredBy": "  Lestow.",
+        "linktoPoweredBy": "https://lestow.com/"
+      },
       "description": "Official information and consular services from our embassies and consulates worldwide.",
       "socialLinks": [
         {
@@ -102,7 +106,7 @@
           {
             "icon": "phone",
             "value": "+1 (000) 000-0000",
-            "href": "tel:+12025550100"
+            "href": "tel:+10000000000"
           },
           {
             "icon": "mail",
@@ -551,7 +555,7 @@
                   "icon": "mail",
                   "label": "Consular Enquiries",
                   "value": "info@xyz.com",
-                  "href": "mailto:consular@example.com"
+                  "href": "mailto:info@xyz.com"
                 }
               ]
             }

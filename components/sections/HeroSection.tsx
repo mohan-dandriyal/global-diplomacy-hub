@@ -226,42 +226,6 @@ export default function HeroSection() {
                             </span>
                         </motion.h1>
 
-                        {/* CTA Buttons */}
-                        <motion.div
-                            variants={itemVariants}
-                            className="mt-3 flex flex-wrap justify-center gap-2 sm:mt-[1.55%]"
-                        >
-                            {buttons.map(({ href, label }) => (
-                                <motion.a
-                                    key={href}
-                                    href={href}
-                                    whileHover={
-                                        reduceMotion
-                                            ? undefined
-                                            : {
-                                                scale: 1.05,
-                                                y: -3,
-                                            }
-                                    }
-                                    whileTap={
-                                        reduceMotion
-                                            ? undefined
-                                            : { scale: 0.96 }
-                                    }
-                                    transition={{
-                                        duration: 0.25,
-                                    }}
-                                    className="group inline-flex items-center gap-[0.8em] rounded-full bg-[#023163] px-[1.6em] py-[1.1em] text-[clamp(0.75rem,1.12cqw,1rem)] leading-none font-medium text-white shadow-sm outline-offset-4 transition-colors hover:bg-[#031531] focus-visible:outline-2 focus-visible:outline-[#3459ed]"
-                                >
-                                    {label}
-
-                                    <ChevronRight
-                                        aria-hidden="true"
-                                        className="size-[1.05em] shrink-0 transition-transform duration-300 group-hover:translate-x-1"
-                                    />
-                                </motion.a>
-                            ))}
-                        </motion.div>
                     </motion.div>
                 </div>
             </Container>

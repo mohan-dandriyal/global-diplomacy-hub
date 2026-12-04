@@ -58,7 +58,7 @@ export default function Footer() {
         quickLinks,
         services,
         contact,
-        copyright,
+        copyRight,
     } = FooterDate;
 
     return (
@@ -267,7 +267,10 @@ export default function Footer() {
             <div className="border-t border-white/10 bg-black/10">
                 <Container className="flex flex-col items-center gap-3 py-5 text-center sm:flex-row sm:justify-center sm:text-left">
                     <p className="font-sans text-xs text-white/60 sm:text-sm text-center">
-                        &copy; {year ? `${year} ` : ""}{copyright}
+                        &copy; {copyRight.copyrightText} 
+                            <a href={copyRight.linktoPoweredBy} target="_blank" rel="noopener noreferrer" className="text-[#e7b94e] hover:text-secondary transition-colors duration-300">
+                                {copyRight.PoweredBy} 
+                        </a>
                     </p>
                 </Container>
             </div>
