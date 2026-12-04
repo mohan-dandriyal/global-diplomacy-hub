@@ -68,7 +68,7 @@ const footer = templateData.common.Footer;
 export const FooterDate = {
     ...footer,
     logo: footer.logoImage,
-    copyright: footer.copyrightText,
+    copyright: footer.copyRight,
     contact: footer.contactInfo,
     socialLinks: footer.socialLinks.map((link) => ({ ...link, href: link.url })),
     quickLinks: {
